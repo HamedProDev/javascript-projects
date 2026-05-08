@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="us">
+  <head>
+    <meta charset="utf-8">
+    <title>Greeting App</title>
+    <style>
+    body{
+    padding: 0em;
+    margin: 0em;
+    }
+    header{
+    background-color: mediumpurple;
+    text-align: center;
+    padding: .1em;
+    margin: 0em;
+    color: #fff;
+    font-family : monospace;
+    }
+    #greet{
+
+    background-color: blue;
+    display: flex;
+    justify-content : center;
+    align-items: center;
+    margin: 10em 30em;
+    padding: 5em;
+    border-radius: 20px;
+    box-shadow: 2px 2px 5px black;
+    }
+    #time{
+    display:flex;
+    justify-content : center;
+    }
+    </style>
+  </head>
+  <body>
+    <header ><h1>This is a greeting App accroding to the time.<h1/></header>
+    <main>
+
+    <div id='greet'>
+      <h1>hello</h1>
+    </div>
+    <div id='time'></div>
+
+    </main>
+    <script>
+    function show_greet(){
+    const greet = document.getElementById('greet');
+    const hello = document.getElementById('time');
+    const date = new Date;
+    const Hours = date.getHours();
+    const Min = date.getMinutes();
+
+    greet.textContent = `The time is ${Hours}:${Min}`;
+
+    if(Hours >= 3 && Hours <= 12){
+    hello.textContent = 'Good Morning';
+    }
+    else{
+    hello.textContent = 'Good Evening'
+    }
+
+
+    }
+    show_greet();
+
+
+    </script>
+
+  </body>
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>NotePro</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<!-- SIDEBAR -->
+<aside class="sidebar">
+    <h2>📝 NotePro</h2>
+    <input type="text" id="search" placeholder="Search...">
+
+    <div id="note_list"></div>
+
+    <button class="new-btn" onclick="openEditor()">+ New</button>
+</aside>
+
+<!-- MAIN -->
+<main class="main">
+
+    <div id="note_display" class="empty">
+        <h2>Select a note</h2>
+    </div>
+
+    <div id="grid"></div>
+
+</main>
+
+<!-- MODAL EDITOR -->
+<div id="editor" class="modal hidden">
+    <div class="modal-content">
+        <input id="title" placeholder="Title">
+        <textarea id="content" placeholder="Write something..."></textarea>
+
+        <input type="file" id="image">
+        <input id="tags" placeholder="tags (comma separated)">
+
+        <div class="actions">
+            <button onclick="saveNote()">Save</button>
+            <button onclick="closeEditor()">Cancel</button>
+        </div>
+    </div>
+</div>
+
+<script src="/js/app.js"></script>
+</body>
+</html>
